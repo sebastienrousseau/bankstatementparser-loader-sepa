@@ -2,7 +2,7 @@
 name = "bankstatementparser-loader-sepa"
 version = "0.0.37"
 description = "ISO 20022 SEPA PAIN.002 Payment Status & PAIN.008 Direct Debit loader for bankstatementparser."
-authors = ["Sebastien Rousseau <sebastian.rousseau@gmail.com>"]
+authors = ["Sebastien Rousseau <sebastienrousseau@users.noreply.github.com>"]
 license = "Apache-2.0 OR MIT"
 readme = "README.md"
 repository = "https://github.com/sebastienrousseau/bankstatementparser-loader-sepa"
